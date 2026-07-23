@@ -1,0 +1,6 @@
+{
+  "name": "Los Girasoles",
+  "description": "Sitio web de Los Girasoles: Moda Americana Accesible. Tienda boutique de ropa americana nueva y seminueva de alta calidad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

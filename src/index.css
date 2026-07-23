@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #6B8E23;
+    --color-secondary: #F4C542;
+    --color-dark-green: #556B2F;
+    --color-text: #333333;
+    --color-bg: #FFFFFF;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-heading {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #6B8E23;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #556B2F;
+}
+
+/* Custom utility buttons */
+.btn-primary {
+  background-color: #556B2F;
+  color: #FFFFFF;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-primary:hover {
+  background-color: #F4C542;
+  color: #333333;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(244, 197, 66, 0.3);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 2px solid #556B2F;
+  color: #556B2F;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #556B2F;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.card-hover-lift {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+}
+
+.card-hover-lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.07), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+}
+
