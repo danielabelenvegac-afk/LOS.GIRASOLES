@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { Sun, Heart, Sparkles, CheckCircle } from 'lucide-react';
+import boutiqueImg from '../assets/images/about_boutique_1784840327924.jpg';
 
 export const AboutUs: React.FC = () => {
   return (
@@ -18,7 +19,7 @@ export const AboutUs: React.FC = () => {
           >
             <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
               <img
-                src="/src/assets/images/about_boutique_1784840327924.jpg"
+                src={boutiqueImg}
                 alt="Boutique Los Girasoles"
                 className="w-full h-full object-cover aspect-[4/3]"
                 referrerPolicy="no-referrer"

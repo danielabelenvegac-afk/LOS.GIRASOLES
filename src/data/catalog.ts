@@ -1,4 +1,6 @@
 import { Product, Testimonial, FAQItem } from '../types';
+import fashionWomenImg from '../assets/images/fashion_women_1784840338468.jpg';
+import fashionMenImg from '../assets/images/fashion_men_1784840346580.jpg';
 
 export const PRODUCTS: Product[] = [
   {
@@ -12,7 +14,7 @@ export const PRODUCTS: Product[] = [
     category: ['Damas', 'Casual', 'Chaquetas', 'Jeans'],
     size: ['S', 'M', 'L'],
     brand: "Levi's Premium",
-    image: '/src/assets/images/fashion_women_1784840338468.jpg',
+    image: fashionWomenImg,
     isNewArrival: true,
     featured: true,
     inStock: true,
@@ -30,7 +32,7 @@ export const PRODUCTS: Product[] = [
     category: ['Caballeros', 'Casual', 'Chaquetas'],
     size: ['M', 'L', 'XL'],
     brand: 'GAP Outfitters',
-    image: '/src/assets/images/fashion_men_1784840346580.jpg',
+    image: fashionMenImg,
     isNewArrival: true,
     featured: true,
     inStock: true,

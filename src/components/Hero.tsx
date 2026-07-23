@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { Sparkles, ShieldCheck, HeartHandshake, MapPin } from 'lucide-react';
+import heroImg from '../assets/images/hero_fashion_banner_1784840317932.jpg';
 
 export const Hero: React.FC = () => {
   return (
@@ -9,7 +10,7 @@ export const Hero: React.FC = () => {
       {/* Background Parallax Image with Dark Overlay */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/src/assets/images/hero_fashion_banner_1784840317932.jpg"
+          src={heroImg}
           alt="Los Girasoles Moda Americana"
           className="w-full h-full object-cover object-center opacity-30 scale-105 transition-transform duration-1000"
           referrerPolicy="no-referrer"
